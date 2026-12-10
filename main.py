@@ -8,9 +8,9 @@ Writes a single horror story for developers (one sentence, at most
 import os
 
 STORY = (
-    "Friday, 11:47 PM, I typed rm -rf on what I thought was staging, "
-    "and now Mara, our lead, rebuilds the customer database every "
-    "morning from screenshots customers email us."
+    "Friday, 11:47 PM, I ran rm -rf on what I thought was staging; "
+    "now Mara, our lead, spends every morning rebuilding the "
+    "production database from customer-emailed screenshots."
 )
 
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
